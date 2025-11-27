@@ -8,7 +8,7 @@
     "react": "^16.6.3",
     "react-dom": "^16.6.3",
     "react-google-charts": "^3.0.10",
-    "react-scripts": "2.1.1",
+    "react-scripts": "5.0.1",
     "react-timeseries-charts": "^0.15.5",
     "reactstrap": "^6.5.0"
   },
